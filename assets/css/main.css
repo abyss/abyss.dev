@@ -56,3 +56,11 @@
     color: theme(--color-zinc-100);
   }
 }
+
+/* Unlayered, so it also beats the transition utilities */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}
