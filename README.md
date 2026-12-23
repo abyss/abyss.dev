@@ -38,6 +38,8 @@ A missing file drops the link silently. `linkedin.svg` comes from `simple-icons@
 
 Code blocks use the Chroma `onedark` style (`hugo gen chromastyles --style=onedark > assets/css/syntax.css`). Tag each fence with a language so it gets highlighted.
 
+Tag Terraform code as `hcl`. `layouts/_markup/render-codeblock-hcl.html` colors its block names as keywords, which Chroma does only for some, such as `resource`.
+
 Callouts use Hugo's alert syntax, for example `> [!NOTE]` on the first line of a blockquote. Types are `NOTE`, `TIP`, `IMPORTANT`, `WARNING`, and `CAUTION`.
 
 ## License

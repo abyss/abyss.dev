@@ -1,0 +1,5 @@
+{{- /* Chroma gives most Terraform block names the same class as argument names (nx).
+       Mark a name that opens a block as a keyword (k), as Chroma does for `resource`. */ -}}
+{{- $code := (transform.HighlightCodeBlock .).Wrapped -}}
+{{- $blockName := `(<span class="cl">\s*)<span class="nx">([^<]+)</span>((?: <span class="s2">[^<]*</span>)* <span class="p">\{)` -}}
+{{- replaceRE $blockName `$1<span class="k">$2</span>$3` $code | safeHTML -}}
