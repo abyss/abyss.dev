@@ -33,7 +33,7 @@
   <link rel="{{ .Rel }}" type="{{ .MediaType.Type }}" href="{{ .Permalink }}" title="{{ $.Site.Title }}">
   {{ end }}
 
-  {{ $desc := .Params.description | default .Site.Params.description }}
+  {{ $desc := .Description | default .Site.Params.description }}
   {{ with $desc }}<meta name="description" content="{{ . }}">{{ end }}
   {{ with .Site.Params.keywords }}<meta name="keywords" content="{{ . }}">{{ end }}
 
